@@ -1,0 +1,50 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.goodesign/mcp",
+  "title": "Goodesign AI Interior Design & Product Scenes",
+  "description": "AI virtual staging, interior redesign, photo enhancement, exterior edits, and product scenes.",
+  "version": "1.0.1",
+  "websiteUrl": "https://www.goodesign.io/mcp",
+  "repository": {
+    "url": "https://github.com/showhoo/goodesign-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.goodesign.io/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer gd_live_... API key from https://www.goodesign.io/account#mcp-api-keys",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "goodesign-mcp",
+      "version": "1.0.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "GOODESIGN_API_KEY",
+          "description": "Your Goodesign MCP API key (gd_live_...)",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "GOODESIGN_OUTPUT_DIR",
+          "description": "Optional directory where rendered images passed via save_to_path are saved",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}

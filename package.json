@@ -1,0 +1,40 @@
+{
+  "name": "goodesign-mcp",
+  "version": "1.0.1",
+  "mcpName": "io.goodesign/mcp",
+  "description": "Zero-dependency MCP stdio bridge for Goodesign AI (local photo upload & sandboxed output saving).",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://www.goodesign.io/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/showhoo/goodesign-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/showhoo/goodesign-mcp/issues"
+  },
+  "bin": {
+    "goodesign-mcp": "bin/goodesign-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "server.json",
+    "glama.json",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "goodesign",
+    "virtual-staging",
+    "interior-design",
+    "product-photography",
+    "real-estate"
+  ]
+}
