@@ -2,6 +2,8 @@
 
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.goodesign%2Fmcp-1f6feb)](https://registry.modelcontextprotocol.io)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+[![Goodesign AI MCP connector](https://glama.ai/mcp/connectors/io.goodesign/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.goodesign/mcp)
+[![showhoo/goodesign-mcp MCP server](https://glama.ai/mcp/servers/showhoo/goodesign-mcp/badges/score.svg)](https://glama.ai/mcp/servers/showhoo/goodesign-mcp)
 
 Official zero-dependency Model Context Protocol (MCP) stdio bridge and Streamable HTTP manifest for **[Goodesign AI](https://www.goodesign.io/mcp)** — AI virtual staging, interior redesign across 34 architectural styles, real-estate photo enhancement, exterior edits, and e-commerce product scene generation from a single photo.
 
@@ -71,6 +73,13 @@ Use this when you want the agent to upload photos directly from your local disk 
 - API keys use prefix `gd_live_`, are SHA-256 hashed at rest, and can be revoked anytime from your Goodesign account.
 - Zero third-party runtime dependencies in `goodesign-mcp` (Node.js >= 20 built-ins only).
 - Signed render URLs expire after 15 minutes (`Cache-Control: private, no-store`).
+
+## Glama Listing & MCP Inspector
+
+Browse all 6 Goodesign AI tools, inspect quality scores and endpoint health, or test the server live in your browser with [Glama MCP Inspector](https://glama.ai/mcp/inspector):
+
+- **Glama Connector (`io.goodesign/mcp`)**: [https://glama.ai/mcp/connectors/io.goodesign/mcp](https://glama.ai/mcp/connectors/io.goodesign/mcp)
+- **Glama Server (`showhoo/goodesign-mcp`)**: [https://glama.ai/mcp/servers/showhoo/goodesign-mcp](https://glama.ai/mcp/servers/showhoo/goodesign-mcp)
 
 ## Links
 - Developer Documentation: [https://www.goodesign.io/mcp](https://www.goodesign.io/mcp)
