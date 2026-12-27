@@ -4,6 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 [![Goodesign AI MCP connector](https://glama.ai/mcp/connectors/io.goodesign/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.goodesign/mcp)
 [![showhoo/goodesign-mcp MCP server](https://glama.ai/mcp/servers/showhoo/goodesign-mcp/badges/score.svg)](https://glama.ai/mcp/servers/showhoo/goodesign-mcp)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/showhoo/goodesign-mcp)
 
 Official zero-dependency Model Context Protocol (MCP) stdio bridge and Streamable HTTP manifest for **[Goodesign AI](https://www.goodesign.io/mcp)** — AI virtual staging, interior redesign across 31 style guides (34 Studio/MCP style presets), real-estate photo enhancement, exterior edits, and e-commerce product scene generation from a single photo.
 
@@ -91,3 +92,15 @@ Browse all 6 Goodesign AI tools, inspect quality scores and endpoint health, or 
 
 ## License
 MIT © 2026 [Goodesign AI](https://www.goodesign.io)
+
+## Maintainer
+
+<p>
+  <a href="https://isot.si/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://isot.si/assets/brand/badge-maintained-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://isot.si/assets/brand/badge-maintained-light.svg">
+      <img alt="Powered by isot.si" src="https://isot.si/assets/brand/badge-maintained-dark.svg" height="28">
+    </picture>
+  </a>
+</p>
