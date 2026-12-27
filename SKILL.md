@@ -1,15 +1,15 @@
 ---
 name: goodesign-interior-design
-description: Use the Goodesign MCP server to virtually stage empty rooms, redesign interiors across 34 styles, enhance/upscale photos, edit exteriors, and place products into photorealistic lifestyle scenes.
+description: Use the Goodesign AI MCP server to virtually stage empty rooms, redesign interiors across 34 style presets (31 style guides on /styles), enhance/upscale photos, edit exteriors, and place products into photorealistic lifestyle scenes.
 ---
 
-# Goodesign MCP Skill
+# Goodesign AI MCP Skill
 
 When the user asks to stage a room, redesign an interior, enhance/upscale a real-estate photo, edit an exterior photo, or generate e-commerce product scenes:
 
 ## 1. Discover Capabilities & Check Quota
 - Call `list_tools` before guessing any `solution` slug or required field (`requires_extra`, `supports_exact_text`, presets).
-- Call `list_styles` to inspect valid `style` IDs (34 interior styles such as `japandi`, `minimalist`, `scandinavian`, `quiet-luxury`), `room` values, and `placement` values.
+- Call `list_styles` to inspect valid `style` IDs (34 Studio/MCP style presets corresponding to 31 style guide pages on `/styles`, such as `japandi`, `minimalist`, `scandinavian`, `quiet-luxury`), `room` values, and `placement` values.
 - Call `get_account_status` to check `credits` and active rate limits (`free` vs `paid`). Warn the user if `credits_remaining <= 5`.
 
 ## 2. Choose the Right Tool (1 credit = 1 generated image)

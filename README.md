@@ -6,12 +6,14 @@
 [![showhoo/goodesign-mcp MCP server](https://glama.ai/mcp/servers/showhoo/goodesign-mcp/badges/score.svg)](https://glama.ai/mcp/servers/showhoo/goodesign-mcp)
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/showhoo/goodesign-mcp)
 
-Official zero-dependency Model Context Protocol (MCP) stdio bridge and Streamable HTTP manifest for **[Goodesign AI](https://www.goodesign.io/mcp)** — AI virtual staging, interior redesign across 34 architectural styles, real-estate photo enhancement, exterior edits, and e-commerce product scene generation from a single photo.
+Official zero-dependency Model Context Protocol (MCP) stdio bridge and Streamable HTTP manifest for **[Goodesign AI](https://www.goodesign.io/mcp)** — AI virtual staging, interior redesign across 31 style guides (34 Studio/MCP style presets), real-estate photo enhancement, exterior edits, and e-commerce product scene generation from a single photo.
+
+Operated by Henan Showhoo Industrial Co., Ltd. (Ruzhou, Pingdingshan, Henan, China). Goodesign AI (`goodesign.io`) is not affiliated with Anita Goodesign (embroidery), GOODesign (Seoul product design studio), or GooDesign (`goodesign.ca`, Halifax interior design).
 
 ## Capabilities
 
 - **6 MCP Tools (`list_tools`, `list_styles`, `get_account_status`, `edit_room_photo`, `generate_product_scene`, `get_generation_job`)**
-- **20 AI Design Workflows**: `virtual-staging`, `empty-your-space`, `redesign-furnished-rooms`, `interior-home-renovation`, `repaint-wall`, `day-to-dusk`, `sky-replacement`, `object-removal`, `add-pool`, `image-enhancement`, `image-upscale`, `lawn-replacement`, `render-exterior-structures`, `add-furniture-objects`, `swap-furniture-objects`, `furniture-facelift`, `restyle-surfaces`, `seasonal-reset`, `festive-flip`, plus `product-scenes` (`stage` / `edit`).
+- **21 Live Web Tools (20 MCP Design Workflows + Retouch Studio on web)**: `virtual-staging`, `empty-your-space`, `redesign-furnished-rooms`, `interior-home-renovation`, `repaint-wall`, `day-to-dusk`, `sky-replacement`, `object-removal`, `add-pool`, `image-enhancement`, `image-upscale`, `lawn-replacement`, `render-exterior-structures`, `add-furniture-objects`, `swap-furniture-objects`, `furniture-facelift`, `restyle-surfaces`, `seasonal-reset`, `festive-flip`, `product-scenes` (`stage` / `edit`), plus interactive [Retouch Studio](https://www.goodesign.io/retouch) on the web.
 - **Local File Support (`goodesign-mcp` bridge)**:
   - `local_image_path`: validates JPG/PNG/WebP magic bytes locally (`<= 10 MB`) and uploads cleanly via `/api/mcp/upload`.
   - `save_to_path`: downloads finished renders into `GOODESIGN_OUTPUT_DIR` (jailed to prevent path traversal or accidental overwrites).
@@ -89,7 +91,7 @@ Browse all 6 Goodesign AI tools, inspect quality scores and endpoint health, or 
 - Agent Skill Definition: [`SKILL.md`](./SKILL.md)
 
 ## License
-MIT © 2026 [Goodesign](https://www.goodesign.io)
+MIT © 2026 [Goodesign AI](https://www.goodesign.io)
 
 ## Maintainer
 
