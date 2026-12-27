@@ -3,7 +3,7 @@
   "name": "io.goodesign/mcp",
   "title": "Goodesign AI Interior Design & Product Scenes",
   "description": "AI virtual staging, interior redesign, photo enhancement, exterior edits, and product scenes.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://www.goodesign.io/mcp",
   "repository": {
     "url": "https://github.com/showhoo/goodesign-mcp",
@@ -27,7 +27,7 @@
     {
       "registryType": "npm",
       "identifier": "goodesign-mcp",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "transport": {
         "type": "stdio"
       },
